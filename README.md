@@ -1,4 +1,4 @@
-# starclass
+# starclass: cluster your starred GitHub repositories by topic
 
 Automatically cluster your starred GitHub repositories using semantic similarity analysis. This tool intelligently tracks your starred repos, analyzes their content, and groups them into meaningful clusters with incremental updates to preserve your established organization.
 
